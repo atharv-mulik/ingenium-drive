@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" fill="#0B1220"/>
+  <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M0 240H400M40 0V280M80 0V280M120 0V280M160 0V280M200 0V280M240 0V280M280 0V280M320 0V280M360 0V280" stroke="#1E293B" stroke-width="1"/>
+  <rect x="112" y="92" width="166" height="96" rx="8" fill="#111C33" stroke="#38BDF8" stroke-width="2.5"/>
+  <rect x="278" y="122" width="14" height="36" rx="2" fill="#38BDF8"/>
+  <path d="M204 114L180 144H198L192 168L220 136H200L204 114Z" fill="#38BDF8"/>
+  <text x="200" y="256" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11" letter-spacing="2">POWER &amp; BATTERIES</text>
+</svg>

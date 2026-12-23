@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" fill="none">
+  <rect width="400" height="280" fill="#0B1220"/>
+  <path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M0 240H400M40 0V280M80 0V280M120 0V280M160 0V280M200 0V280M240 0V280M280 0V280M320 0V280M360 0V280" stroke="#1E293B" stroke-width="1"/>
+  <circle cx="200" cy="140" r="68" stroke="#38BDF8" stroke-width="3" fill="#111C33"/>
+  <circle cx="200" cy="140" r="28" stroke="#94A3B8" stroke-width="2.5" fill="#0B1220"/>
+  <circle cx="200" cy="88" r="6" fill="#38BDF8"/><circle cx="252" cy="140" r="6" fill="#38BDF8"/>
+  <circle cx="200" cy="192" r="6" fill="#38BDF8"/><circle cx="148" cy="140" r="6" fill="#38BDF8"/>
+  <text x="200" y="256" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="11" letter-spacing="2">FLANGES &amp; ACCESSORIES</text>
+</svg>
